@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "VITE_GOOGLE_API_KEY": "@google_api_key",
+    "VITE_GOOGLE_PROJECT_ID": "@google_project_id",
+    "VITE_GOOGLE_PROJECT_NUMBER": "@google_project_number"
+  }
+}

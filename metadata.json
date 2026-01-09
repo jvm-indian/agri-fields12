@@ -1,0 +1,9 @@
+{
+  "name": "Agri Fields - Future of Farming",
+  "description": "The digital gurukul for the modern farmer. AI-powered crop diagnosis, farming advice, and management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
